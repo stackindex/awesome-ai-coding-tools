@@ -72,6 +72,7 @@ Tools appear once, alphabetically within their main workflow. [How we select too
 - [Devin Cloud](https://docs.devin.ai/get-started/first-run) - Plans changes against a selected repository, then writes code, runs commands and opens a pull request.
 - [GitLab Duo Developer Flow](https://docs.gitlab.com/user/project/merge_requests/developer/) - Turns a GitLab issue into a draft merge request and revises the changes in response to review comments.
 - [OpenHands](https://docs.openhands.dev/overview/introduction) - Runs coding agents on a schedule or in response to events in hosted or self-managed workspaces.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Delegates coding tasks to installed local CLI agents such as Claude Code or Codex and keeps their work in the desktop project for review.
 - [Tembo](https://www.tembo.io/) - Runs coding agents in separate cloud machines and turns requests from Slack or GitHub into pull requests.
 - [Warp Cloud Agents](https://docs.warp.dev/platform/) - Investigates failed builds and reviews pull requests on Warp infrastructure or your own machines.
 
